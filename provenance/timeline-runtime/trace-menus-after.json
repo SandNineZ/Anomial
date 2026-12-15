@@ -1,0 +1,28 @@
+{
+  "variant": {
+    "label": "menus-after"
+  },
+  "runs": [],
+  "whole": {
+    "clip": {
+      "firstMs": 12.230000000447035,
+      "visibleLayoutMedianMs": 4.78999999910593,
+      "nextFrameMedianMs": 16.58499999716878,
+      "height": 348
+    },
+    "keyframe": {
+      "firstMs": 336.78999999910593,
+      "visibleLayoutMedianMs": 3.5049999989569187,
+      "nextFrameMedianMs": 16.605000000447035,
+      "height": 120
+    },
+    "verified": [
+      "lazy submenus",
+      "disabled paste",
+      "built-in and saved preset assignment",
+      "menu and keyboard",
+      "independent handles",
+      "undo"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "variant": {
+    "label": "import-final-video",
+    "tracks": 100,
+    "count": 1,
+    "seconds": 180,
+    "kind": "video",
+    "mode": "parent"
+  },
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [],
+  "import": {
+    "firstClipMs": 176.81499999947846,
+    "analysisReadyMs": 176.8899999987334,
+    "peaksReadyMs": 176.89499999955297,
+    "docWrites": [
+      {
+        "at": 86.68999999947846,
+        "version": 7,
+        "clips": 100
+      },
+      {
+        "at": 90.80499999970198,
+        "version": 8,
+        "clips": 101
+      },
+      {
+        "at": 95.42999999970198,
+        "version": 9,
+        "clips": 101
+      }
+    ],
+    "metadata": [
+      {
+        "id": "21a51fe0-08a9-44c5-8de0-912f9401e184",
+        "importKey": "file:1956:20b6849ac5077188b1222a1b35cc3ed148a1c6526c0dc354fa7ebd8e6a14f14e",
+        "name": "Imported media 0",
+        "type": "video",
+        "width": 64,
+        "height": 64,
+        "duration": 1,
+        "hasAudio": true,
+        "fps": 12
+      }
+    ],
+    "undoVerified": true
+  },
+  "whole": {
+    "frames": 26,
+    "fps": 28.390788281156162,
+    "maxMs": 366.3699999999999,
+    "over25": 4,
+    "over50": 2
+  },
+  "completion": {
+    "frames": 7,
+    "fps": 11.675715346059865,
+    "maxMs": 366.3699999999999,
+    "over25": 4,
+    "over50": 2
+  },
+  "functions": {
+    "modTimelineDropPreview": {
+      "calls": 1,
+      "totalMs": 0.5599999986588955,
+      "maxMs": 0.5599999986588955
+    },
+    "import.G": {
+      "calls": 1,
+      "totalMs": 0.900000000372529,
+      "maxMs": 0.900000000372529
+    },
+    "import.K": {
+      "calls": 1,
+      "totalMs": 1.7300000004470348,
+      "maxMs": 1.7300000004470348
+    },
+    "import.q": {
+      "calls": 1,
+      "totalMs": 0.03499999828636646,
+      "maxMs": 0.03499999828636646
+    },
+    "model.dF": {
+      "calls": 3,
+      "totalMs": 0.31000000052154064,
+      "maxMs": 0.3049999997019768
+    },
+    "model.dD": {
+      "calls": 3,
+      "totalMs": 4.089999999850988,
+      "maxMs": 1.4599999990314245
+    },
+    "c5.paint": {
+      "calls": 1,
+      "totalMs": 0.6349999997764826,
+      "maxMs": 0.6349999997764826
+    },
+    "model.rt": {
+      "calls": 1,
+      "totalMs": 0.18500000052154064,
+      "maxMs": 0.18500000052154064
+    }
+  },
+  "longTasks": [
+    {
+      "at": 82.86999999918044,
+      "duration": 93
+    },
+    {
+      "at": 286.0849999990314,
+      "duration": 352
+    }
+  ]
+}

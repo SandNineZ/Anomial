@@ -1,0 +1,99 @@
+{
+  "variant": {
+    "label": "import-scoped-one",
+    "tracks": 100,
+    "count": 1,
+    "seconds": 180
+  },
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [],
+  "import": {
+    "firstClipMs": 438.67500000074506,
+    "analysisReadyMs": 760.125,
+    "peaksReadyMs": 760.1299999998882,
+    "docWrites": [
+      {
+        "at": 131.8950000004843,
+        "version": 6,
+        "clips": 100
+      },
+      {
+        "at": 137.56000000052154,
+        "version": 7,
+        "clips": 101
+      },
+      {
+        "at": 144.98500000033528,
+        "version": 8,
+        "clips": 101
+      }
+    ]
+  },
+  "whole": {
+    "frames": 69,
+    "fps": 46.03713662354299,
+    "maxMs": 299.8249999999998,
+    "over25": 3,
+    "over50": 2
+  },
+  "completion": {
+    "frames": 35,
+    "fps": 58.38149806924044,
+    "maxMs": 33.32499999999982,
+    "over25": 1,
+    "over50": 0
+  },
+  "functions": {
+    "modTimelineDropPreview": {
+      "calls": 1,
+      "totalMs": 1.165000000037253,
+      "maxMs": 1.165000000037253
+    },
+    "import.G": {
+      "calls": 1,
+      "totalMs": 1.3550000004470348,
+      "maxMs": 1.3550000004470348
+    },
+    "import.K": {
+      "calls": 1,
+      "totalMs": 2.794999999925494,
+      "maxMs": 2.794999999925494
+    },
+    "import.q": {
+      "calls": 1,
+      "totalMs": 0.049999999813735485,
+      "maxMs": 0.049999999813735485
+    },
+    "model.dF": {
+      "calls": 3,
+      "totalMs": 0.34999999962747097,
+      "maxMs": 0.3349999999627471
+    },
+    "model.dD": {
+      "calls": 3,
+      "totalMs": 6.660000000149012,
+      "maxMs": 3.315000000409782
+    },
+    "c5.paint": {
+      "calls": 2,
+      "totalMs": 3.7099999990314245,
+      "maxMs": 2.7749999994412065
+    },
+    "model.rt": {
+      "calls": 1,
+      "totalMs": 0.2149999998509884,
+      "maxMs": 0.2149999998509884
+    },
+    "model.modPrepareAudioAnalysis": {
+      "calls": 1,
+      "totalMs": 3.1850000005215406,
+      "maxMs": 3.1850000005215406
+    }
+  },
+  "longTasks": [
+    {
+      "at": 124.91500000003725,
+      "duration": 270
+    }
+  ]
+}

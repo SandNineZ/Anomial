@@ -1,0 +1,14 @@
+{
+  "variant": {
+    "label": "audit"
+  },
+  "runs": [],
+  "whole": {
+    "menuMedianMs": 3.219999998807907,
+    "menuFirstMs": 10.530000001192093,
+    "barScans": 0,
+    "rowScans": 1,
+    "moveAndUndo": true,
+    "mask": "lock, presets, reflection, saved shape, live frame, tabs, apply"
+  }
+}

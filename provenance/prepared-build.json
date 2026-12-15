@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-27T16:49:07.427Z",
+  "sourcesValid": true,
+  "buildInputs": 90,
+  "changedModules": [
+    "src/modules/06p0_d4hxsrbh/module-47944--VideoSourceManager-drawableSize.js",
+    "src/modules/0fbmk5ib9ynm1/module-50810_92743_54549--del-get.js",
+    "src/modules/0qkrqj1snogm5/module-71998--ExportDialog.js",
+    "src/modules/12a4_xgy92vup/module-34207_90418--ShortcutHint-ContextMenuHost.js",
+    "src/modules/2g4d3tj25w7nv/module-23370_41385--useArrowKeyOwnership-ScrubInput.js",
+    "src/modules/2g4d3tj25w7nv/module-52116--ThemedSelect.js",
+    "src/modules/2g4d3tj25w7nv/module-55836_30488--isMac-MAX_SHORTCUTS_PER_ACTION.js",
+    "src/modules/2mb3uhak2l-1d/module-76535--Editor.js",
+    "src/modules/2murlons8pp8y/module-8499_16791--isCommandAvailable-registerCommand.js",
+    "src/modules/2murlons8pp8y/module-54378--decodeAudioFile-estimatePcmBytes.js",
+    "src/modules/2murlons8pp8y/module-18426_37387--BITCRUSHER_PROCESSOR-PITCH_PROCESSOR.js",
+    "src/modules/2murlons8pp8y/module-28917--AudioMixer-BASS_HZ.js",
+    "src/modules/2murlons8pp8y/module-7128--Renderer.js",
+    "src/modules/2murlons8pp8y/module-14171_94054_5360--boundaryX-boundaryXInRun.js",
+    "src/modules/373tl56ksg-q9/module-62749_64453_78502--beginHistoryGesture-decomposeSpaceMatr.js"
+  ],
+  "runtimeModified": false,
+  "applicationExecuted": false,
+  "testsRun": false
+}

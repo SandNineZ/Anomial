@@ -1,0 +1,366 @@
+{
+  "variant": {
+    "label": "orbit-zoom-profile"
+  },
+  "runs": [],
+  "whole": {
+    "fps": 48.03778972791933,
+    "p95": 33.375,
+    "changes": 36,
+    "initial": 360,
+    "peak": 514.144287109375,
+    "final": 360,
+    "pixels": {
+      "flat": 2400,
+      "tilted": 1198,
+      "preview": 1198
+    },
+    "sceneAndRuler": true
+  },
+  "trace": [
+    {
+      "gesture": "bench-trim-start-0",
+      "grouped": {
+        "EventDispatch": {
+          "calls": 78,
+          "totalMs": 11.911999999999999,
+          "maxMs": 2.541
+        },
+        "FunctionCall": {
+          "calls": 309,
+          "totalMs": 22.84999999999999,
+          "maxMs": 2.203
+        },
+        "PrePaint": {
+          "calls": 26,
+          "totalMs": 20.968999999999998,
+          "maxMs": 1.328
+        },
+        "IntersectionObserverController::computeIntersections": {
+          "calls": 51,
+          "totalMs": 13.877,
+          "maxMs": 1.178
+        },
+        "Layerize": {
+          "calls": 26,
+          "totalMs": 327.4050000000001,
+          "maxMs": 16.463
+        },
+        "Commit": {
+          "calls": 25,
+          "totalMs": 15.415000000000003,
+          "maxMs": 0.961
+        },
+        "RunTask": {
+          "calls": 122,
+          "totalMs": 486.94499999999977,
+          "maxMs": 24.854
+        },
+        "FireAnimationFrame": {
+          "calls": 75,
+          "totalMs": 37.051,
+          "maxMs": 2.12
+        },
+        "UpdateLayoutTree": {
+          "calls": 25,
+          "totalMs": 8.368,
+          "maxMs": 0.576
+        },
+        "Layout": {
+          "calls": 1,
+          "totalMs": 1.043,
+          "maxMs": 1.043
+        },
+        "Paint": {
+          "calls": 91,
+          "totalMs": 62.08899999999998,
+          "maxMs": 3.367
+        },
+        "UpdateLayer": {
+          "calls": 1171,
+          "totalMs": 1.5289999999999564,
+          "maxMs": 0.028
+        },
+        "EvaluateScript": {
+          "calls": 4,
+          "totalMs": 0.43399999999999994,
+          "maxMs": 0.121
+        }
+      },
+      "cpuTop": [
+        {
+          "frame": {
+            "functionName": "(program)",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 450.382
+        },
+        {
+          "frame": {
+            "functionName": "(idle)",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 21.831
+        },
+        {
+          "frame": {
+            "functionName": "dispatchEvent",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 19.294
+        },
+        {
+          "frame": {
+            "functionName": "w",
+            "scriptId": "10",
+            "url": "http://127.0.0.1:57465/__bench__/driver.js",
+            "lineNumber": 31,
+            "columnNumber": 111
+          },
+          "selfMs": 3.823
+        },
+        {
+          "frame": {
+            "functionName": "modWheelProjection",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 594,
+            "columnNumber": 29
+          },
+          "selfMs": 1.507
+        },
+        {
+          "frame": {
+            "functionName": "requestAnimationFrame",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 0.387
+        },
+        {
+          "frame": {
+            "functionName": "c",
+            "scriptId": "19",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/2murlons8pp8y.js",
+            "lineNumber": 1163,
+            "columnNumber": 12
+          },
+          "selfMs": 0.387
+        },
+        {
+          "frame": {
+            "functionName": "draw",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 617,
+            "columnNumber": 15
+          },
+          "selfMs": 0.333
+        },
+        {
+          "frame": {
+            "functionName": "prepareWhilePaused",
+            "scriptId": "19",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/2murlons8pp8y.js",
+            "lineNumber": 1429,
+            "columnNumber": 22
+          },
+          "selfMs": 0.256
+        },
+        {
+          "frame": {
+            "functionName": "clearTimeout",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 0.187
+        },
+        {
+          "frame": {
+            "functionName": "(garbage collector)",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 0.166
+        },
+        {
+          "frame": {
+            "functionName": "",
+            "scriptId": "10",
+            "url": "http://127.0.0.1:57465/__bench__/driver.js",
+            "lineNumber": 0,
+            "columnNumber": 1
+          },
+          "selfMs": 0.154
+        },
+        {
+          "frame": {
+            "functionName": "tj",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 46046
+          },
+          "selfMs": 0.066
+        },
+        {
+          "frame": {
+            "functionName": "tR",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 45005
+          },
+          "selfMs": 0.051
+        },
+        {
+          "frame": {
+            "functionName": "ex",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 40625,
+            "columnNumber": 19
+          },
+          "selfMs": 0.037
+        },
+        {
+          "frame": {
+            "functionName": "fF",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 216924
+          },
+          "selfMs": 0.014
+        },
+        {
+          "frame": {
+            "functionName": "tR",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:57465/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 45005
+          },
+          "selfMs": 0.013
+        }
+      ],
+      "largest": [
+        {
+          "name": "RunTask",
+          "atMs": 487.547,
+          "durationMs": 24.854
+        },
+        {
+          "name": "RunTask",
+          "atMs": 463.16,
+          "durationMs": 24.313
+        },
+        {
+          "name": "RunTask",
+          "atMs": 297.553,
+          "durationMs": 23.662
+        },
+        {
+          "name": "RunTask",
+          "atMs": 398.156,
+          "durationMs": 22.787
+        },
+        {
+          "name": "RunTask",
+          "atMs": 275.162,
+          "durationMs": 22.348
+        },
+        {
+          "name": "RunTask",
+          "atMs": 198.681,
+          "durationMs": 21.64
+        },
+        {
+          "name": "RunTask",
+          "atMs": 120.372,
+          "durationMs": 21.41
+        },
+        {
+          "name": "RunTask",
+          "atMs": 441.708,
+          "durationMs": 21.273
+        },
+        {
+          "name": "RunTask",
+          "atMs": 420.982,
+          "durationMs": 20.689
+        },
+        {
+          "name": "RunTask",
+          "atMs": 377.625,
+          "durationMs": 20.485
+        },
+        {
+          "name": "RunTask",
+          "atMs": 254.669,
+          "durationMs": 20.432
+        },
+        {
+          "name": "RunTask",
+          "atMs": 234.29,
+          "durationMs": 20.334
+        },
+        {
+          "name": "RunTask",
+          "atMs": 177.838,
+          "durationMs": 19.5
+        },
+        {
+          "name": "RunTask",
+          "atMs": 358.27,
+          "durationMs": 19.322
+        },
+        {
+          "name": "RunTask",
+          "atMs": 321.246,
+          "durationMs": 18.698
+        },
+        {
+          "name": "RunTask",
+          "atMs": 141.818,
+          "durationMs": 18.329
+        },
+        {
+          "name": "RunTask",
+          "atMs": 83.708,
+          "durationMs": 18.259
+        },
+        {
+          "name": "RunTask",
+          "atMs": 102.162,
+          "durationMs": 18.138
+        },
+        {
+          "name": "RunTask",
+          "atMs": 340.134,
+          "durationMs": 18.095
+        },
+        {
+          "name": "RunTask",
+          "atMs": 160.178,
+          "durationMs": 17.633
+        }
+      ]
+    }
+  ]
+}

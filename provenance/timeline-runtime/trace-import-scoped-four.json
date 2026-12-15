@@ -1,0 +1,148 @@
+{
+  "variant": {
+    "label": "import-scoped-four",
+    "tracks": 100,
+    "count": 4,
+    "seconds": 180
+  },
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [],
+  "import": {
+    "firstClipMs": 1054.4749999996275,
+    "analysisReadyMs": 2740.0499999998137,
+    "peaksReadyMs": 2740.05999999959,
+    "docWrites": [
+      {
+        "at": 732.3649999992922,
+        "version": 6,
+        "clips": 100
+      },
+      {
+        "at": 735.8099999995902,
+        "version": 7,
+        "clips": 101
+      },
+      {
+        "at": 742.9049999993294,
+        "version": 8,
+        "clips": 101
+      },
+      {
+        "at": 745.4499999992549,
+        "version": 9,
+        "clips": 101
+      },
+      {
+        "at": 748.5099999997765,
+        "version": 10,
+        "clips": 102
+      },
+      {
+        "at": 753.5499999998137,
+        "version": 11,
+        "clips": 102
+      },
+      {
+        "at": 756.1899999994785,
+        "version": 12,
+        "clips": 102
+      },
+      {
+        "at": 759.0049999998882,
+        "version": 13,
+        "clips": 103
+      },
+      {
+        "at": 762.5,
+        "version": 14,
+        "clips": 103
+      },
+      {
+        "at": 764.6749999998137,
+        "version": 15,
+        "clips": 103
+      },
+      {
+        "at": 766.9749999996275,
+        "version": 16,
+        "clips": 104
+      },
+      {
+        "at": 771.019999999553,
+        "version": 17,
+        "clips": 104
+      }
+    ]
+  },
+  "whole": {
+    "frames": 172,
+    "fps": 49.41818704209165,
+    "maxMs": 299.8300000000004,
+    "over25": 14,
+    "over50": 4
+  },
+  "completion": {
+    "frames": 34,
+    "fps": 53.729456384323704,
+    "maxMs": 66.59000000000015,
+    "over25": 2,
+    "over50": 1
+  },
+  "functions": {
+    "modTimelineDropPreview": {
+      "calls": 1,
+      "totalMs": 0.6200000001117587,
+      "maxMs": 0.6200000001117587
+    },
+    "import.G": {
+      "calls": 4,
+      "totalMs": 2.0450000008568168,
+      "maxMs": 0.6900000004097819
+    },
+    "import.K": {
+      "calls": 4,
+      "totalMs": 4.030000001192093,
+      "maxMs": 1.4850000003352761
+    },
+    "import.q": {
+      "calls": 4,
+      "totalMs": 0.2099999999627471,
+      "maxMs": 0.1650000000372529
+    },
+    "model.dF": {
+      "calls": 12,
+      "totalMs": 0.48499999940395355,
+      "maxMs": 0.4599999999627471
+    },
+    "model.dD": {
+      "calls": 12,
+      "totalMs": 17.174999998882413,
+      "maxMs": 2.0299999993294477
+    },
+    "c5.paint": {
+      "calls": 2,
+      "totalMs": 1.8199999993667006,
+      "maxMs": 0.9299999997019768
+    },
+    "model.rt": {
+      "calls": 4,
+      "totalMs": 1.9649999979883432,
+      "maxMs": 0.8699999991804361
+    },
+    "model.modPrepareAudioAnalysis": {
+      "calls": 4,
+      "totalMs": 16.334999999962747,
+      "maxMs": 5.739999999292195
+    }
+  },
+  "longTasks": [
+    {
+      "at": 723.3799999998882,
+      "duration": 278
+    },
+    {
+      "at": 1001.5299999993294,
+      "duration": 51
+    }
+  ]
+}

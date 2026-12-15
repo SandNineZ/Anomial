@@ -1,0 +1,20 @@
+{
+  "variant": {
+    "label": "menus-before"
+  },
+  "runs": [],
+  "whole": {
+    "clip": {
+      "firstMs": 23.740000002086163,
+      "visibleLayoutMedianMs": 8.844999998807907,
+      "nextFrameMedianMs": 23.13000000268221,
+      "height": 456
+    },
+    "keyframe": {
+      "firstMs": 30.024999998509884,
+      "visibleLayoutMedianMs": 17.259999997913837,
+      "nextFrameMedianMs": 31.975000001490116,
+      "height": 236
+    }
+  }
+}

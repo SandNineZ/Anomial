@@ -1,0 +1,22 @@
+{
+  "kind": "run",
+  "variant": {
+    "label": "orbit-zoom-profile"
+  },
+  "environment": {},
+  "whole": {
+    "fps": 48.03778972791933,
+    "p95": 33.375,
+    "changes": 36,
+    "initial": 360,
+    "peak": 514.144287109375,
+    "final": 360,
+    "pixels": {
+      "flat": 2400,
+      "tilted": 1198,
+      "preview": 1198
+    },
+    "sceneAndRuler": true
+  },
+  "runs": []
+}

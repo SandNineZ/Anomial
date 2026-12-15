@@ -1,0 +1,62 @@
+{
+  "variant": {
+    "steps": [
+      "toolbar",
+      "two distinct times and out of bounds hidden",
+      "two editable native fields",
+      "edit one native value from grouped fields",
+      "split from native lane",
+      "merge from native lane",
+      "atomic group drag",
+      "single undo restores both",
+      "library button",
+      "advanced editor opens",
+      "custom star",
+      "double click splits a closed edge",
+      "native scroll pans viewport",
+      "preview pen outline",
+      "insert point in preview without creating mask",
+      "delete mask",
+      "undo mask deletion",
+      "audio and video playback advances"
+    ]
+  },
+  "runs": [],
+  "whole": {
+    "steps": [
+      "toolbar",
+      "two distinct times and out of bounds hidden",
+      "two editable native fields",
+      "edit one native value from grouped fields",
+      "split from native lane",
+      "merge from native lane",
+      "atomic group drag",
+      "single undo restores both",
+      "library button",
+      "advanced editor opens",
+      "custom star",
+      "double click splits a closed edge",
+      "native scroll pans viewport",
+      "preview pen outline",
+      "insert point in preview without creating mask",
+      "delete mask",
+      "undo mask deletion",
+      "audio and video playback advances"
+    ],
+    "playback": {
+      "seconds": 0.9333333333333333,
+      "uniquePlayheadTimes": 29,
+      "uiFrames": 57,
+      "uiFps": 60.04170754327557
+    }
+  },
+  "audioMixerComparison": {
+    "fixture": "200 audio clips across 20 tracks with fades and crossfades; synthetic mixer inputs; no decoding or rendering",
+    "updatesPerTrial": 1200,
+    "trialsPerVersion": 7,
+    "identicalOutputSamples": 620,
+    "medianBeforeMs": 180.2487,
+    "medianAfterMs": 15.1414
+  },
+  "packageSha256": "C458F6C44ED9BD700FD3EA11EE0CAC1FA3F9CE2F177179508FE8B22503A11117"
+}

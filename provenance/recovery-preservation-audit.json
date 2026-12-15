@@ -1,0 +1,23 @@
+{
+  "auditedAt": "2026-10-22T23:28:42.803Z",
+  "mode": "unmodified-recovery",
+  "installedArchiveSha256": "58072718A6AD17B769641CF647CB48C9804344929D9D710A8BB2C43CE2824A1E",
+  "rebuiltArchiveSha256": "58072718A6AD17B769641CF647CB48C9804344929D9D710A8BB2C43CE2824A1E",
+  "exactFileInventory": true,
+  "filesChecked": 16578,
+  "filesMissing": 0,
+  "filesExtra": 0,
+  "unchangedPackageFiles": 16578,
+  "changedPackageFiles": [],
+  "changedFactories": [],
+  "unchangedFactories": 421,
+  "everyRuntimeFileMatchesRebuiltPackage": true,
+  "installedArchiveUnchanged": true,
+  "originalTypeScriptRecovered": false,
+  "originalSourceMapsPresent": false,
+  "limitations": [
+    "Byte preservation proves inclusion of distributed files, not absence of old bugs.",
+    "Recovery cannot restore original names/types/comments absent from shipped package.",
+    "Modification capacity is established for editable JavaScript and existing build pipeline; future features require implementation and validation."
+  ]
+}

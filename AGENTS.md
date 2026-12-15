@@ -1,0 +1,11 @@
+# Editable Animoia MOD
+
+- Main workspace is this directory. Installed app outside it is separate. Never patch the installed ASAR as part of an ordinary workspace build.
+- Canonical edits: `src/modules/` (421 recovered Turbopack factory expressions), `src/electron/`, `src/out/`, `src/package.json`. `runtime/resources/app` is build output plus preserved dependencies. Do not run npm install; tools and original runtime dependencies are already present.
+- Read `README.md`, `docs/FEATURE-MAP.md`, `docs/MODULES.md`, and `provenance/recovery-manifest.json`. Minified symbol names and grouped factory IDs were preserved intentionally. Do not split factory closures or change alias IDs without adapting registration correctly.
+- All existing MOD changes originate from ASAR SHA256 `58072718A6AD17B769641CF647CB48C9804344929D9D710A8BB2C43CE2824A1E`. Baseline file hashes are in `provenance/baseline-manifest.json`. Original bundle templates are required build inputs; never overwrite them with edited output.
+- Build with `node tools/build.cjs`; pack with `node tools/build.cjs --pack`. Source validation completes before files are published. Unedited recovered factories use original bytes. Build refuses an open editable runtime. No new tests unless the user asks.
+- `Abrir-MOD.cmd` builds and opens the separate runtime. Native single-instance/profile behavior preserved. Save/close the regular Animoia before opening it. Existing settings, licensing and projects stay managed by the app; no bypasses or profile migrations.
+- SBOM is in `provenance/sbom`. It identifies dependencies, not original React/TypeScript sources. No original source maps were shipped. AST extraction/formatting does not prove runtime equivalence; report structural/hash checks separately from actual runtime observations.
+- REA Wakaru recovery is unavailable on this Windows host. Use REA static analysis in focused modules and retained evidence. Original broad analysis timed out; preserved partial coverage is not a complete semantic graph.
+- Keep work terse. Avoid copying full node_modules/runtime/ASAR snapshots repeatedly. Keep original installed package and one existing rolling rollback intact. No proxies or generated media disk cache.

@@ -1,0 +1,32 @@
+{
+  "auditedAt": "2026-10-22T23:32:09.093Z",
+  "mode": "plugins-tab-removed",
+  "installedArchiveSha256": "58072718A6AD17B769641CF647CB48C9804344929D9D710A8BB2C43CE2824A1E",
+  "rebuiltArchiveSha256": "5FD4ACBD9608E6DB14A782EEECB021FB0D659809840E394787FBD616E006A375",
+  "exactFileInventory": true,
+  "filesChecked": 16578,
+  "filesMissing": 0,
+  "filesExtra": 0,
+  "unchangedPackageFiles": 16577,
+  "changedPackageFiles": [
+    {
+      "path": "out/_next/static/chunks/2mb3uhak2l-1d.js",
+      "originalSha256": "E0AB83D2032B2AD1A7FF37EB360402083D2882CE0DF27C77EB5658A5529CFA52",
+      "currentSha256": "DE1EC57B4FA76153695643F47ABEF5F590104648193CCD0752EDA3A3EBC50AA3"
+    }
+  ],
+  "changedFactories": [
+    "src/modules/2mb3uhak2l-1d/module-76535--Editor.js"
+  ],
+  "unchangedFactories": 420,
+  "runtimeSupportFilesVerified": 137,
+  "everyRuntimeFileMatchesRebuiltPackage": true,
+  "installedArchiveUnchanged": true,
+  "originalTypeScriptRecovered": false,
+  "originalSourceMapsPresent": false,
+  "limitations": [
+    "Byte preservation proves inclusion of distributed files, not absence of old bugs.",
+    "Recovery cannot restore original names/types/comments absent from shipped package.",
+    "Modification capacity is established for editable JavaScript and existing build pipeline; future features require implementation and validation."
+  ]
+}

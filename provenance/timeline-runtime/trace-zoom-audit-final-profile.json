@@ -1,0 +1,650 @@
+{
+  "variant": {
+    "label": "wheel zoom"
+  },
+  "runs": [],
+  "whole": {
+    "clips": 100,
+    "keys": 400,
+    "paints": 144,
+    "paintMs": 66.95000003650784,
+    "p50": 66.5300000000002,
+    "p95": 83.26499999999942,
+    "fps": 17.86533999975187,
+    "keyCenterFromTop": 0.6521739130434783,
+    "keyBottomGap": 2,
+    "roundTrip": true,
+    "newlyVisibleWaveform": true
+  },
+  "trace": [
+    {
+      "gesture": "bench-trim-start-0",
+      "grouped": {
+        "RunTask": {
+          "calls": 51,
+          "totalMs": 478.6359999999999,
+          "maxMs": 43.8
+        },
+        "FireAnimationFrame": {
+          "calls": 33,
+          "totalMs": 36.02400000000001,
+          "maxMs": 4.16
+        },
+        "FunctionCall": {
+          "calls": 157,
+          "totalMs": 232.18999999999994,
+          "maxMs": 33.858
+        },
+        "EventDispatch": {
+          "calls": 36,
+          "totalMs": 9.683000000000002,
+          "maxMs": 1.876
+        },
+        "PrePaint": {
+          "calls": 16,
+          "totalMs": 42.753,
+          "maxMs": 8.262
+        },
+        "Layerize": {
+          "calls": 9,
+          "totalMs": 60.643,
+          "maxMs": 10.73
+        },
+        "Commit": {
+          "calls": 8,
+          "totalMs": 4.171,
+          "maxMs": 1.263
+        },
+        "UpdateLayoutTree": {
+          "calls": 21,
+          "totalMs": 9.976000000000003,
+          "maxMs": 1.482
+        },
+        "Layout": {
+          "calls": 21,
+          "totalMs": 71.15899999999999,
+          "maxMs": 13.298
+        },
+        "Paint": {
+          "calls": 28,
+          "totalMs": 218.93100000000004,
+          "maxMs": 18.619
+        },
+        "UpdateLayer": {
+          "calls": 341,
+          "totalMs": 0.7030000000000005,
+          "maxMs": 0.041
+        },
+        "EvaluateScript": {
+          "calls": 2,
+          "totalMs": 0.15,
+          "maxMs": 0.088
+        },
+        "HitTest": {
+          "calls": 1,
+          "totalMs": 0.858,
+          "maxMs": 0.858
+        },
+        "V8.GC_HEAP_EXTERNAL_PROLOGUE": {
+          "calls": 1,
+          "totalMs": 0.011,
+          "maxMs": 0.011
+        },
+        "MinorGC": {
+          "calls": 1,
+          "totalMs": 3.042,
+          "maxMs": 3.042
+        },
+        "V8.GC_HEAP_PROLOGUE": {
+          "calls": 1,
+          "totalMs": 0.003,
+          "maxMs": 0.003
+        },
+        "V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED": {
+          "calls": 1,
+          "totalMs": 0.927,
+          "maxMs": 0.927
+        },
+        "V8.GC_MC_COMPLETE_SWEEPING": {
+          "calls": 1,
+          "totalMs": 0.011,
+          "maxMs": 0.011
+        },
+        "V8.GC_MC_SWEEP": {
+          "calls": 1,
+          "totalMs": 0.001,
+          "maxMs": 0.001
+        },
+        "V8.GC_TIME_TO_SAFEPOINT": {
+          "calls": 1,
+          "totalMs": 0.003,
+          "maxMs": 0.003
+        },
+        "V8.GC_SCAVENGER": {
+          "calls": 1,
+          "totalMs": 2.037,
+          "maxMs": 2.037
+        },
+        "V8.GC_HEAP_PROLOGUE_SAFEPOINT": {
+          "calls": 1,
+          "totalMs": 0.001,
+          "maxMs": 0.001
+        },
+        "V8.GC_SCAVENGER_SCAVENGE": {
+          "calls": 1,
+          "totalMs": 2.016,
+          "maxMs": 2.016
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_IDENTIFY": {
+          "calls": 1,
+          "totalMs": 0.199,
+          "maxMs": 0.199
+        },
+        "ComputeWeaknessProcessor start": {
+          "calls": 1,
+          "totalMs": 0.009,
+          "maxMs": 0.009
+        },
+        "V8.GC_SCAVENGER_TRACED_HANDLES_COMPUTE_WEAKNESS_PARALLEL": {
+          "calls": 1,
+          "totalMs": 0.112,
+          "maxMs": 0.112
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_COLLECT_OLD_TO_NEW_PAGES": {
+          "calls": 1,
+          "totalMs": 0.022,
+          "maxMs": 0.022
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE": {
+          "calls": 1,
+          "totalMs": 1.495,
+          "maxMs": 1.495
+        },
+        "Parallel scavenge started": {
+          "calls": 1,
+          "totalMs": 0.001,
+          "maxMs": 0.001
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_ROOTS": {
+          "calls": 1,
+          "totalMs": 0.237,
+          "maxMs": 0.237
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_PARALLEL": {
+          "calls": 1,
+          "totalMs": 1.12,
+          "maxMs": 1.12
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_WEAK_GLOBAL_HANDLES_PROCESS": {
+          "calls": 1,
+          "totalMs": 0.083,
+          "maxMs": 0.083
+        },
+        "ClearWeaknessProcessor start": {
+          "calls": 1,
+          "totalMs": 0.002,
+          "maxMs": 0.002
+        },
+        "V8.GC_SCAVENGER_TRACED_HANDLES_RESET_PARALLEL": {
+          "calls": 1,
+          "totalMs": 0.05,
+          "maxMs": 0.05
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_FINALIZE": {
+          "calls": 1,
+          "totalMs": 0.067,
+          "maxMs": 0.067
+        },
+        "V8.GC_SCAVENGER_SCAVENGE_RESTORE_AND_QUARANTINE_PINNED": {
+          "calls": 1,
+          "totalMs": 0.014,
+          "maxMs": 0.014
+        },
+        "V8.GC_SCAVENGER_FREE_REMEMBERED_SET": {
+          "calls": 1,
+          "totalMs": 0.033,
+          "maxMs": 0.033
+        },
+        "V8.GC_SCAVENGER_SWEEP_ARRAY_BUFFERS": {
+          "calls": 1,
+          "totalMs": 0.007,
+          "maxMs": 0.007
+        },
+        "V8.GC_SCAVENGER_RESIZE_NEW_SPACE": {
+          "calls": 1,
+          "totalMs": 0.001,
+          "maxMs": 0.001
+        },
+        "V8.GC_HEAP_EPILOGUE_SAFEPOINT": {
+          "calls": 1,
+          "totalMs": 0.004,
+          "maxMs": 0.004
+        },
+        "V8.GC_HEAP_EPILOGUE": {
+          "calls": 1,
+          "totalMs": 0.004,
+          "maxMs": 0.004
+        },
+        "V8.GC_HEAP_EXTERNAL_EPILOGUE": {
+          "calls": 1,
+          "totalMs": 0.012,
+          "maxMs": 0.012
+        }
+      },
+      "cpuTop": [
+        {
+          "frame": {
+            "functionName": "(program)",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 265.455
+        },
+        {
+          "frame": {
+            "functionName": "",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 31142,
+            "columnNumber": 27
+          },
+          "selfMs": 79.9
+        },
+        {
+          "frame": {
+            "functionName": "(idle)",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 20
+        },
+        {
+          "frame": {
+            "functionName": "dispatchEvent",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 8.846
+        },
+        {
+          "frame": {
+            "functionName": "querySelectorAll",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 8.003
+        },
+        {
+          "frame": {
+            "functionName": "lt",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 64771
+          },
+          "selfMs": 7.309
+        },
+        {
+          "frame": {
+            "functionName": "tx",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 41150
+          },
+          "selfMs": 6.965
+        },
+        {
+          "frame": {
+            "functionName": "aS",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 79171
+          },
+          "selfMs": 4.605
+        },
+        {
+          "frame": {
+            "functionName": "e",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 25328,
+            "columnNumber": 40
+          },
+          "selfMs": 4.379
+        },
+        {
+          "frame": {
+            "functionName": "(garbage collector)",
+            "scriptId": "0",
+            "url": "",
+            "lineNumber": -1,
+            "columnNumber": -1
+          },
+          "selfMs": 3.595
+        },
+        {
+          "frame": {
+            "functionName": "",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 25310,
+            "columnNumber": 52
+          },
+          "selfMs": 3.527
+        },
+        {
+          "frame": {
+            "functionName": "ow",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 90325
+          },
+          "selfMs": 3.296
+        },
+        {
+          "frame": {
+            "functionName": "",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 38280,
+            "columnNumber": 27
+          },
+          "selfMs": 2.528
+        },
+        {
+          "frame": {
+            "functionName": "iy",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 117789
+          },
+          "selfMs": 2.354
+        },
+        {
+          "frame": {
+            "functionName": "",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 72176
+          },
+          "selfMs": 2.33
+        },
+        {
+          "frame": {
+            "functionName": "sh",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 154659
+          },
+          "selfMs": 2.138
+        },
+        {
+          "frame": {
+            "functionName": "rO",
+            "scriptId": "21",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/373tl56ksg-q9.js",
+            "lineNumber": 2205,
+            "columnNumber": 13
+          },
+          "selfMs": 2.128
+        },
+        {
+          "frame": {
+            "functionName": "ln",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 65537
+          },
+          "selfMs": 2.105
+        },
+        {
+          "frame": {
+            "functionName": "tP",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 41402
+          },
+          "selfMs": 2.093
+        },
+        {
+          "frame": {
+            "functionName": "",
+            "scriptId": "7",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/turbopack-3r4u_4ly34bvc.js",
+            "lineNumber": 0,
+            "columnNumber": 2709
+          },
+          "selfMs": 2.091
+        },
+        {
+          "frame": {
+            "functionName": "r.useCallback",
+            "scriptId": "5",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/1xxjigybucl_o.js",
+            "lineNumber": 30,
+            "columnNumber": 16737
+          },
+          "selfMs": 2.056
+        },
+        {
+          "frame": {
+            "functionName": "id",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 108996
+          },
+          "selfMs": 2.043
+        },
+        {
+          "frame": {
+            "functionName": "p",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 71193
+          },
+          "selfMs": 2.022
+        },
+        {
+          "frame": {
+            "functionName": "refresh",
+            "scriptId": "18",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/2mb3uhak2l-1d.js",
+            "lineNumber": 25390,
+            "columnNumber": 39
+          },
+          "selfMs": 2.022
+        },
+        {
+          "frame": {
+            "functionName": "iN",
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js",
+            "lineNumber": 0,
+            "columnNumber": 120067
+          },
+          "selfMs": 2.017
+        }
+      ],
+      "largest": [
+        {
+          "name": "RunTask",
+          "atMs": 190.585,
+          "durationMs": 43.8
+        },
+        {
+          "name": "RunTask",
+          "atMs": 113.63,
+          "durationMs": 42.648
+        },
+        {
+          "name": "RunTask",
+          "atMs": 397.233,
+          "durationMs": 41.149
+        },
+        {
+          "name": "RunTask",
+          "atMs": 334.164,
+          "durationMs": 38.457
+        },
+        {
+          "name": "RunTask",
+          "atMs": 267.793,
+          "durationMs": 38.033
+        },
+        {
+          "name": "RunTask",
+          "atMs": 52.116,
+          "durationMs": 35.853
+        },
+        {
+          "name": "RunTask",
+          "atMs": 464.879,
+          "durationMs": 35.83
+        },
+        {
+          "name": "RunTask",
+          "atMs": 156.508,
+          "durationMs": 33.995
+        },
+        {
+          "name": "FunctionCall",
+          "atMs": 156.537,
+          "durationMs": 33.858,
+          "data": {
+            "columnNumber": 3115,
+            "frame": "6C73408779057FB14126A57627AF51D3",
+            "functionName": "O",
+            "isolate": "5313652542241285258",
+            "lineNumber": 1,
+            "sampleTraceId": 1183818878596565,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js"
+          }
+        },
+        {
+          "name": "RunTask",
+          "atMs": 234.451,
+          "durationMs": 33.257
+        },
+        {
+          "name": "FunctionCall",
+          "atMs": 234.529,
+          "durationMs": 33.106,
+          "data": {
+            "columnNumber": 3115,
+            "frame": "6C73408779057FB14126A57627AF51D3",
+            "functionName": "O",
+            "isolate": "5313652542241285258",
+            "lineNumber": 1,
+            "sampleTraceId": 1183818878596127,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js"
+          }
+        },
+        {
+          "name": "RunTask",
+          "atMs": 305.885,
+          "durationMs": 27.754
+        },
+        {
+          "name": "FunctionCall",
+          "atMs": 305.911,
+          "durationMs": 27.656,
+          "data": {
+            "columnNumber": 3115,
+            "frame": "6C73408779057FB14126A57627AF51D3",
+            "functionName": "O",
+            "isolate": "5313652542241285258",
+            "lineNumber": 1,
+            "sampleTraceId": 1183818878596174,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js"
+          }
+        },
+        {
+          "name": "RunTask",
+          "atMs": 25.116,
+          "durationMs": 26.978
+        },
+        {
+          "name": "FunctionCall",
+          "atMs": 25.198,
+          "durationMs": 26.817,
+          "data": {
+            "columnNumber": 3115,
+            "frame": "6C73408779057FB14126A57627AF51D3",
+            "functionName": "O",
+            "isolate": "5313652542241285258",
+            "lineNumber": 1,
+            "sampleTraceId": 1183818878596525,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js"
+          }
+        },
+        {
+          "name": "RunTask",
+          "atMs": 438.446,
+          "durationMs": 25.658
+        },
+        {
+          "name": "RunTask",
+          "atMs": 87.977,
+          "durationMs": 25.632
+        },
+        {
+          "name": "FunctionCall",
+          "atMs": 438.502,
+          "durationMs": 25.524,
+          "data": {
+            "columnNumber": 3115,
+            "frame": "6C73408779057FB14126A57627AF51D3",
+            "functionName": "O",
+            "isolate": "5313652542241285258",
+            "lineNumber": 1,
+            "sampleTraceId": 1183818878596329,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js"
+          }
+        },
+        {
+          "name": "FunctionCall",
+          "atMs": 88.01,
+          "durationMs": 25.164,
+          "data": {
+            "columnNumber": 3115,
+            "frame": "6C73408779057FB14126A57627AF51D3",
+            "functionName": "O",
+            "isolate": "5313652542241285258",
+            "lineNumber": 1,
+            "sampleTraceId": 1183818878596499,
+            "scriptId": "6",
+            "url": "http://127.0.0.1:54466/_next/static/chunks/0_-bx1iu8rlqz.js"
+          }
+        },
+        {
+          "name": "RunTask",
+          "atMs": 372.731,
+          "durationMs": 24.473
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "variant": {
+    "label": "import-serial-one",
+    "tracks": 100,
+    "count": 1,
+    "seconds": 180,
+    "kind": "audio",
+    "mode": "parent"
+  },
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [],
+  "import": {
+    "firstClipMs": 245.18999999947846,
+    "analysisReadyMs": 721.5600000005215,
+    "peaksReadyMs": 721.570000000298,
+    "docWrites": [
+      {
+        "at": 166.19500000029802,
+        "version": 6,
+        "clips": 101
+      }
+    ],
+    "metadata": [
+      {
+        "id": "46a2af5b-355e-4647-8c0b-49a5f67f04db",
+        "importKey": "file:17280044:597a7067b3cae3f932431bd2f62189f790731e5785b582eebcf9e4c421e09b23",
+        "name": "Imported media 0",
+        "type": "audio",
+        "width": 0,
+        "height": 0,
+        "duration": 180,
+        "hasAudio": true
+      }
+    ],
+    "undoVerified": true
+  },
+  "whole": {
+    "frames": 76,
+    "fps": 51.27720728136344,
+    "maxMs": 116.55499999999984,
+    "over25": 4,
+    "over50": 2
+  },
+  "completion": {
+    "frames": 34,
+    "fps": 56.711090354110745,
+    "maxMs": 49.940000000000055,
+    "over25": 1,
+    "over50": 0
+  },
+  "functions": {
+    "modTimelineDropPreview": {
+      "calls": 1,
+      "totalMs": 0.8049999997019768,
+      "maxMs": 0.8049999997019768
+    },
+    "import.G": {
+      "calls": 1,
+      "totalMs": 1.0800000000745058,
+      "maxMs": 1.0800000000745058
+    },
+    "import.K": {
+      "calls": 1,
+      "totalMs": 2.1149999983608723,
+      "maxMs": 2.1149999983608723
+    },
+    "import.q": {
+      "calls": 1,
+      "totalMs": 0.054999999701976776,
+      "maxMs": 0.054999999701976776
+    },
+    "model.dF": {
+      "calls": 1,
+      "totalMs": 0.2599999997764826,
+      "maxMs": 0.2599999997764826
+    },
+    "model.dD": {
+      "calls": 1,
+      "totalMs": 1.4049999993294477,
+      "maxMs": 1.4049999993294477
+    },
+    "c5.paint": {
+      "calls": 2,
+      "totalMs": 2.180000001564622,
+      "maxMs": 1.1450000014156103
+    },
+    "model.rt": {
+      "calls": 1,
+      "totalMs": 0.2050000000745058,
+      "maxMs": 0.2050000000745058
+    },
+    "model.modPrepareAudioAnalysis": {
+      "calls": 1,
+      "totalMs": 3.1349999997764826,
+      "maxMs": 3.1349999997764826
+    }
+  },
+  "longTasks": [
+    {
+      "at": 158.86999999918044,
+      "duration": 86
+    },
+    {
+      "at": 245.38499999977648,
+      "duration": 52
+    }
+  ]
+}

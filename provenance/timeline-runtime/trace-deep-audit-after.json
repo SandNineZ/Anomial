@@ -1,0 +1,379 @@
+{
+  "variant": {
+    "label": "deep-audit-after",
+    "snap": "on",
+    "previewWaveforms": "on",
+    "tracks": 100,
+    "edge": "out",
+    "commit": true,
+    "velocityPxPerSec": 80
+  },
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [
+    {
+      "iteration": 0,
+      "initialWidth": 360,
+      "firstVisibleWidthChangeMs": 52.57000000029802,
+      "firstMoveToVisibleChangeMs": 19.969999998807907,
+      "release": {
+        "committed": true,
+        "after": [
+          0,
+          9.166666666666666
+        ],
+        "restored": [
+          0,
+          6
+        ],
+        "previewCleared": true
+      },
+      "waveformFrames": 153,
+      "whole": {
+        "frames": 154,
+        "fps": 59.28161461561261,
+        "p50Ms": 16.649999999999636,
+        "p95Ms": 16.829999999999927,
+        "maxMs": 33.30999999999949,
+        "over25Ms": 2,
+        "over50Ms": 0,
+        "clipWidthChanges": 95
+      },
+      "first500": {
+        "frames": 29,
+        "fps": 60.033950233925346,
+        "p50Ms": 16.645000000000437,
+        "p95Ms": 16.75500000000011,
+        "maxMs": 16.88000000000011,
+        "over25Ms": 0,
+        "over50Ms": 0,
+        "clipWidthChanges": 19
+      },
+      "steady": {
+        "frames": 100,
+        "fps": 58.871838950197386,
+        "p50Ms": 16.649999999999636,
+        "p95Ms": 16.86999999999989,
+        "maxMs": 33.30999999999949,
+        "over25Ms": 2,
+        "over50Ms": 0,
+        "clipWidthChanges": 67
+      },
+      "functions": {
+        "modGetTimelineDragCache": {
+          "calls": 154,
+          "totalMs": 1.814999993890524,
+          "maxMs": 0.7400000020861626,
+          "first500Ms": 1.035000003874302
+        },
+        "modSnapTimelineDrag": {
+          "calls": 154,
+          "totalMs": 1.415000006556511,
+          "maxMs": 0.21000000089406967,
+          "first500Ms": 0.5299999974668026
+        },
+        "ModTimelineDropPreview.updateWaveforms": {
+          "calls": 96,
+          "totalMs": 1.235000018030405,
+          "maxMs": 0.6500000022351742,
+          "first500Ms": 0.7949999943375587
+        },
+        "modTimelineDropPreview": {
+          "calls": 96,
+          "totalMs": 7.504999995231628,
+          "maxMs": 1.0850000008940697,
+          "first500Ms": 2.4100000001490116
+        },
+        "modShowTimelinePlan": {
+          "calls": 95,
+          "totalMs": 8.09000001102686,
+          "maxMs": 1.1950000002980232,
+          "first500Ms": 2.785000003874302
+        },
+        "modPreviewClipTrim": {
+          "calls": 154,
+          "totalMs": 10.190000005066395,
+          "maxMs": 1.425000000745058,
+          "first500Ms": 3.649999998509884
+        },
+        "c5.paint": {
+          "calls": 3,
+          "totalMs": 0.9349999986588955,
+          "maxMs": 0.3999999985098839,
+          "first500Ms": 0.9349999986588955
+        },
+        "ModTimelineDropPreview.paintWaveforms": {
+          "calls": 1,
+          "totalMs": 1.0799999982118607,
+          "maxMs": 1.0799999982118607,
+          "first500Ms": 1.0799999982118607
+        },
+        "model.dF": {
+          "calls": 1,
+          "totalMs": 0.3999999985098839,
+          "maxMs": 0.3999999985098839,
+          "first500Ms": 0
+        },
+        "model.dD": {
+          "calls": 1,
+          "totalMs": 1.3949999995529652,
+          "maxMs": 1.3949999995529652,
+          "first500Ms": 0
+        }
+      }
+    },
+    {
+      "iteration": 1,
+      "initialWidth": 360,
+      "firstVisibleWidthChangeMs": 50.975000001490116,
+      "firstMoveToVisibleChangeMs": 17.78999999910593,
+      "release": {
+        "committed": true,
+        "after": [
+          0,
+          9.166666666666666
+        ],
+        "restored": [
+          0,
+          6
+        ],
+        "previewCleared": true
+      },
+      "waveformFrames": 155,
+      "whole": {
+        "frames": 156,
+        "fps": 60.04584269143944,
+        "p50Ms": 16.650000000001455,
+        "p95Ms": 16.829999999999927,
+        "maxMs": 16.875,
+        "over25Ms": 0,
+        "over50Ms": 0,
+        "clipWidthChanges": 95
+      },
+      "first500": {
+        "frames": 29,
+        "fps": 60.03208611499252,
+        "p50Ms": 16.604999999999563,
+        "p95Ms": 16.860000000000582,
+        "maxMs": 16.875,
+        "over25Ms": 0,
+        "over50Ms": 0,
+        "clipWidthChanges": 19
+      },
+      "steady": {
+        "frames": 101,
+        "fps": 60.052382325573106,
+        "p50Ms": 16.650000000001455,
+        "p95Ms": 16.784999999999854,
+        "maxMs": 16.850000000000364,
+        "over25Ms": 0,
+        "over50Ms": 0,
+        "clipWidthChanges": 67
+      },
+      "functions": {
+        "modGetTimelineDragCache": {
+          "calls": 156,
+          "totalMs": 1.0950000137090683,
+          "maxMs": 0.22500000149011612,
+          "first500Ms": 0.3750000037252903
+        },
+        "modSnapTimelineDrag": {
+          "calls": 156,
+          "totalMs": 1.0350000113248825,
+          "maxMs": 0.03500000014901161,
+          "first500Ms": 0.24000000208616257
+        },
+        "ModTimelineDropPreview.updateWaveforms": {
+          "calls": 96,
+          "totalMs": 1.054999977350235,
+          "maxMs": 0.46000000089406967,
+          "first500Ms": 0.5749999955296516
+        },
+        "modTimelineDropPreview": {
+          "calls": 96,
+          "totalMs": 5.959999952465296,
+          "maxMs": 0.6050000004470348,
+          "first500Ms": 1.4799999855458736
+        },
+        "modShowTimelinePlan": {
+          "calls": 95,
+          "totalMs": 6.384999997913837,
+          "maxMs": 0.6200000010430813,
+          "first500Ms": 1.6599999964237213
+        },
+        "modPreviewClipTrim": {
+          "calls": 156,
+          "totalMs": 8.065000001341105,
+          "maxMs": 0.7100000008940697,
+          "first500Ms": 2.0499999970197678
+        },
+        "c5.paint": {
+          "calls": 3,
+          "totalMs": 1.0600000023841858,
+          "maxMs": 0.5650000013411045,
+          "first500Ms": 1.0600000023841858
+        },
+        "ModTimelineDropPreview.paintWaveforms": {
+          "calls": 1,
+          "totalMs": 1.1150000020861626,
+          "maxMs": 1.1150000020861626,
+          "first500Ms": 1.1150000020861626
+        },
+        "model.dF": {
+          "calls": 1,
+          "totalMs": 0.30000000074505806,
+          "maxMs": 0.30000000074505806,
+          "first500Ms": 0
+        },
+        "model.dD": {
+          "calls": 1,
+          "totalMs": 1.205000001937151,
+          "maxMs": 1.205000001937151,
+          "first500Ms": 0
+        }
+      }
+    },
+    {
+      "iteration": 2,
+      "initialWidth": 360,
+      "firstVisibleWidthChangeMs": 37.16000000014901,
+      "firstMoveToVisibleChangeMs": 18.25,
+      "release": {
+        "committed": true,
+        "after": [
+          0,
+          9.166666666666666
+        ],
+        "restored": [
+          0,
+          6
+        ],
+        "previewCleared": true
+      },
+      "waveformFrames": 154,
+      "whole": {
+        "frames": 155,
+        "fps": 59.66839769179539,
+        "p50Ms": 16.654999999998836,
+        "p95Ms": 16.789999999999054,
+        "maxMs": 33.32999999999993,
+        "over25Ms": 1,
+        "over50Ms": 0,
+        "clipWidthChanges": 95
+      },
+      "first500": {
+        "frames": 29,
+        "fps": 60.051976020624636,
+        "p50Ms": 16.664999999999054,
+        "p95Ms": 16.75500000000102,
+        "maxMs": 16.775000000001455,
+        "over25Ms": 0,
+        "over50Ms": 0,
+        "clipWidthChanges": 19
+      },
+      "steady": {
+        "frames": 101,
+        "fps": 59.4610824271896,
+        "p50Ms": 16.650000000001455,
+        "p95Ms": 16.799999999999272,
+        "maxMs": 33.32999999999993,
+        "over25Ms": 1,
+        "over50Ms": 0,
+        "clipWidthChanges": 68
+      },
+      "functions": {
+        "modGetTimelineDragCache": {
+          "calls": 155,
+          "totalMs": 1.2500000186264515,
+          "maxMs": 0.2749999985098839,
+          "first500Ms": 0.4100000187754631
+        },
+        "modSnapTimelineDrag": {
+          "calls": 155,
+          "totalMs": 1.1499999836087227,
+          "maxMs": 0.02500000223517418,
+          "first500Ms": 0.16999997943639755
+        },
+        "ModTimelineDropPreview.updateWaveforms": {
+          "calls": 96,
+          "totalMs": 1.1850000247359276,
+          "maxMs": 0.580000001937151,
+          "first500Ms": 0.6850000098347664
+        },
+        "modTimelineDropPreview": {
+          "calls": 96,
+          "totalMs": 6.540000006556511,
+          "maxMs": 0.7149999998509884,
+          "first500Ms": 1.555000003427267
+        },
+        "modShowTimelinePlan": {
+          "calls": 95,
+          "totalMs": 6.900000002235174,
+          "maxMs": 0.7199999988079071,
+          "first500Ms": 1.7200000062584877
+        },
+        "modPreviewClipTrim": {
+          "calls": 155,
+          "totalMs": 8.814999990165234,
+          "maxMs": 0.7999999970197678,
+          "first500Ms": 2.110000003129244
+        },
+        "c5.paint": {
+          "calls": 3,
+          "totalMs": 0.875,
+          "maxMs": 0.3499999977648258,
+          "first500Ms": 0.875
+        },
+        "ModTimelineDropPreview.paintWaveforms": {
+          "calls": 1,
+          "totalMs": 0.9349999986588955,
+          "maxMs": 0.9349999986588955,
+          "first500Ms": 0.9349999986588955
+        },
+        "model.dF": {
+          "calls": 1,
+          "totalMs": 0.35999999940395355,
+          "maxMs": 0.35999999940395355,
+          "first500Ms": 0
+        },
+        "model.dD": {
+          "calls": 1,
+          "totalMs": 1.530000001192093,
+          "maxMs": 1.530000001192093,
+          "first500Ms": 0
+        }
+      }
+    }
+  ],
+  "longTasks": [
+    {
+      "at": 6546.119999997318,
+      "duration": 63,
+      "blockingDuration": null
+    },
+    {
+      "at": 6803.419999998063,
+      "duration": 79,
+      "blockingDuration": null
+    },
+    {
+      "at": 10076.809999998659,
+      "duration": 51,
+      "blockingDuration": null
+    },
+    {
+      "at": 10333.654999997467,
+      "duration": 86,
+      "blockingDuration": null
+    },
+    {
+      "at": 13590.279999997467,
+      "duration": 73,
+      "blockingDuration": null
+    },
+    {
+      "at": 13857.625,
+      "duration": 66,
+      "blockingDuration": null
+    }
+  ]
+}

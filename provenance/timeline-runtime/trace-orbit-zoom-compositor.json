@@ -1,0 +1,20 @@
+{
+  "variant": {
+    "label": "orbit-zoom-compositor"
+  },
+  "runs": [],
+  "whole": {
+    "fps": 42.38859746728131,
+    "p95": 49.784999999999854,
+    "changes": 36,
+    "initial": 360,
+    "peak": 514.144287109375,
+    "final": 360,
+    "pixels": {
+      "flat": 2400,
+      "tilted": 1198,
+      "preview": 1198
+    },
+    "sceneAndRuler": true
+  }
+}

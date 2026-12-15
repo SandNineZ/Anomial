@@ -1,0 +1,19 @@
+{
+  "variant": {
+    "label": "wheel zoom"
+  },
+  "runs": [],
+  "whole": {
+    "clips": 100,
+    "keys": 400,
+    "paints": 2412,
+    "paintMs": 787.9150000065565,
+    "p50": 133.2449999999999,
+    "p95": 216.45999999999913,
+    "fps": 7.3035719538779444,
+    "keyCenterFromTop": 0.5495923913043478,
+    "keyBottomGap": 4.359375,
+    "roundTrip": true,
+    "newlyVisibleWaveform": true
+  }
+}

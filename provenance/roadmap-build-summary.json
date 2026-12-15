@@ -1,0 +1,36 @@
+{
+  "recordedAt": "2026-10-23T00:11:51.380Z",
+  "scope": "Roadmap implementation checkpoint; build and source review only",
+  "package": {
+    "path": "LOCAL_PROFILE\\AppData\\Local\\Programs\\Animoia\\mod-workspace\\dist\\app.asar",
+    "sha256": "4FF0459DE0E2D57D9251E4D8C0A068C5320808440EFE0754012AFFD3C8BD4F6B",
+    "verifiedFiles": 16578
+  },
+  "installedArchiveSha256": "58072718A6AD17B769641CF647CB48C9804344929D9D710A8BB2C43CE2824A1E",
+  "installedArchiveMatchesStartingCheckpoint": true,
+  "untouchedModuleBytesPreserved": true,
+  "changedFactorySources": [
+    "src/modules/0qkrqj1snogm5/module-71998--ExportDialog.js",
+    "src/modules/2g4d3tj25w7nv/module-23370_41385--useArrowKeyOwnership-ScrubInput.js",
+    "src/modules/2g4d3tj25w7nv/module-55836_30488--isMac-MAX_SHORTCUTS_PER_ACTION.js",
+    "src/modules/2mb3uhak2l-1d/module-76535--Editor.js",
+    "src/modules/2murlons8pp8y/module-28917--AudioMixer-BASS_HZ.js",
+    "src/modules/2murlons8pp8y/module-7128--Renderer.js",
+    "src/modules/373tl56ksg-q9/module-62749_64453_78502--beginHistoryGesture-decomposeSpaceMatr.js"
+  ],
+  "canonicalSourceRoot": "LOCAL_PROFILE\\AppData\\Local\\Programs\\Animoia\\mod-workspace/src",
+  "runtimeExecuted": false,
+  "testsAdded": false,
+  "testsRun": false,
+  "remainingValidation": [
+    "UI interactions and undo/save-reopen in the running application",
+    "Rendered preview/export comparison for physics, Puppet and all effects",
+    "Listening and exported-audio verification for fades/crossfades",
+    "Measured performance and profiler display during real media playback"
+  ],
+  "notes": [
+    "Original installed app remains separate",
+    "No proxies, media cache files or dependency installation added",
+    "Runtime pack contains all earlier MOD changes plus this checkpoint"
+  ]
+}

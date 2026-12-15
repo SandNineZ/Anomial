@@ -1,0 +1,152 @@
+.anomial-startup-native {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.anomial-startup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: #111113;
+}
+
+.anomial-startup {
+  box-sizing: border-box;
+  display: flex;
+  width: min(420px, 100vw);
+  height: min(300px, 100vh);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid #2e323a;
+  border-radius: 16px;
+  background: #14171d;
+  color: #f0f5f5;
+  font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+  user-select: none;
+}
+
+.anomial-startup-mark {
+  display: block;
+  width: clamp(44px, 28vh, 82px);
+  height: auto;
+}
+
+.anomial-startup-name {
+  margin: 9px 0 0;
+  font-size: 39px;
+  font-weight: 650;
+  line-height: 1.08;
+  letter-spacing: -.055em;
+}
+
+.anomial-startup-status {
+  min-height: 1.3em;
+  margin: 28px 16px 10px;
+  color: #a8b1c0;
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.anomial-startup-progress {
+  width: min(172px, 70%);
+  height: 3px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #2b3541;
+}
+
+.anomial-startup-progress > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #76f5d0;
+  transition: width .1s linear;
+}
+
+.anomial-startup-progress[data-indeterminate] > span {
+  width: 33%;
+  animation: anomial-startup-sweep 1.25s ease-in-out infinite;
+}
+
+@keyframes anomial-startup-sweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(305%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anomial-startup-progress[data-indeterminate] > span {
+    transform: translateX(100%);
+    animation: none;
+  }
+  .anomial-startup-progress > span { transition: none; }
+}
+
+.anomial-settings-rail {
+  width: clamp(158px, 23vw, 222px);
+  padding: 16px 12px;
+}
+
+.anomial-settings-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.anomial-settings-mark {
+  flex: none;
+  width: 34px;
+  height: 34px;
+}
+
+.anomial-settings-heading h2 {
+  display: grid;
+  margin: 0;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -.04em;
+  line-height: 1.2;
+}
+
+.anomial-settings-heading small {
+  margin-top: 3px;
+  color: var(--muted-foreground);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.anomial-settings-nav {
+  margin-top: 12px;
+}
+
+.anomial-settings-tab {
+  color: var(--muted-foreground);
+}
+
+.anomial-settings-tab:hover {
+  background: var(--accent);
+  color: var(--foreground);
+}
+
+.anomial-settings-tab[aria-current="true"] {
+  background: color-mix(in srgb, #76f5d0 12%, var(--panel-deep));
+  box-shadow: inset 2px 0 #76f5d0;
+  color: var(--foreground);
+}
+
+.anomial-settings-tab:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 1px;
+}
+
+.anomial-settings-panel-header {
+  min-height: 60px;
+  background: var(--panel);
+}
