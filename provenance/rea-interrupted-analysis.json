@@ -1,9 +1,0 @@
-{
-  "content": [
-    {
-      "type": "text",
-      "text": "{\"error\":{\"code\":\"provider_timeout\",\"category\":\"timeout\",\"message\":\"Analysis took too long. Try a smaller request, then run `rea doctor` if it continues.\",\"retryable\":true,\"remediation\":{\"action\":\"Analysis took too long. Try a smaller request, then run `rea doctor` if it continues.\"},\"details\":{\"operation\":\"analyze_javascript_application\",\"timeout_ms\":60000,\"captured_output\":{\"stdout\":\"\",\"stderr\":\"\",\"truncated\":false,\"stderr_bytes\":0,\"exit_code\":null,\"signal\":null},\"partial_observation\":{\"kind\":\"retained-evidence\",\"evidence_id\":\"ev_dcd40da6a3761b0ce217bc8a70d25fea4f5c0ecf17617f7b1f2ab959ce50a664\"}}}}"
-    }
-  ],
-  "isError": true
-}

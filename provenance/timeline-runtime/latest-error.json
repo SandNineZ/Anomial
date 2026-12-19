@@ -1,5 +1,0 @@
-{
-  "kind": "error",
-  "message": "Corner keys missing",
-  "stack": "Error: Corner keys missing\n    at assert (http://127.0.0.1:58364/__bench__/driver.js:40:112)\n    at http://127.0.0.1:58364/__bench__/driver.js:66:226"
-}
