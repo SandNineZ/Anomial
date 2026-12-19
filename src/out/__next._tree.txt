@@ -1,3 +1,0 @@
-:HL["/_next/static/chunks/413_6ho4-e2ke.css","style"]
-:HL["/_next/static/media/inter_variable_latin-s.p.0gsaq8ukbf34m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"iQAg35lh-tKieGuRklubt"}
