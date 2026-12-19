@@ -1,6 +1,0 @@
-/runtime/
-/.runtime-stage-*/
-/dist/
-/provenance/last-build.json
-*.mod-build.tmp
-*.log
